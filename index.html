@@ -32,7 +32,7 @@ section{position:relative;z-index:2;min-height:95vh;padding:65px 20px;display:fl
 <label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" required maxlength="120" autocomplete="name" placeholder="Enter your full name">
 <label for="employeeNumber">Employee Number</label><input id="employeeNumber" name="employeeNumber" type="text" required maxlength="40" placeholder="Enter your employee number">
 <fieldset><legend>Your Response</legend><label class="choice"><input type="radio" name="response" value="Joyfully Attending" required> Joyfully Attending</label><label class="choice"><input type="radio" name="response" value="Regretfully Declining" required> Regretfully Declining</label></fieldset>
-<button type="submit" class="btn">Submit RSVP</button><p id="rsvpThanks" role="status" hidden>Thank you! Your RSVP has been submitted. Please contact the event team if you do not receive confirmation.</p>
+<button type="submit" class="btn">Submit RSVP</button><p id="rsvpThanks" role="status" hidden>Thank you! Let’s gather and glow in X-Mas Aglow SST 2026..!</p>
 </form><iframe name="rsvpSubmitFrame" title="RSVP submission" hidden></iframe><div class="logo"><img src="sunshine-logo.jpg" alt="Sunshine company logo"></div><div class="footer">Powered by Sunshine Tea IT Department</div></div></section>
 <div class="soundcontrol"><span class="musicicon">♫</span><button id="mute" onclick="toggleMute()">🔊</button><input id="volume" aria-label="Music volume" type="range" min="0" max="1" step=".05" value=".65" oninput="setVolume(this.value)"></div><audio id="music" src="christmas-music.mp3" loop preload="auto"></audio>
 <script>
